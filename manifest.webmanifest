@@ -1,0 +1,17 @@
+{
+  "name": "环境微生物学 · 三天冲刺",
+  "short_name": "微生物冲刺",
+  "description": "河海大学环境微生物学期末复习：77 条知识点、翻转卡片、对比表遮行自测",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5f8",
+  "theme_color": "#1f3864",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
