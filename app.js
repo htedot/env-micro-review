@@ -295,7 +295,7 @@ function renderMe(app) {
           '<div class="stat"><b>' + l + '</b><span>学习中</span></div>' +
           '<div class="stat"><b>' + n + '</b><span>没看过</span></div></div>';
   h += '<div class="ask" style="margin:10px 2px">共 ' + items.length + ' 条：前六章 ' + keyItems().length +
-       ' 条（有提纲），后六章 ' + lowItems().length + ' 条（低置信）。累计评分 ' + (ST.graded || 0) + ' 次。</div>';
+       ' 条（有提纲），其余 ' + lowItems().length + ' 条（无提纲，低置信）。累计评分 ' + (ST.graded || 0) + ' 次。</div>';
 
   const left = items.filter(i => boxOf(i.id) < 0);
   h += '<h2 class="sec">一条不落</h2>';
@@ -347,7 +347,10 @@ document.querySelectorAll('#tabs button').forEach(b => { b.onclick = () => go(b.
 document.getElementById('btn-menu').onclick = () => go('me');
 
 fetch('data.json').then(r => r.json()).then(d => {
-  DATA = d; ST = loadState(); render();
+  DATA = d; ST = loadState();
+  const allTab = document.querySelector('[data-tab="all"] i');
+  if (allTab) allTab.textContent = DATA.items.length + ' 条';
+  render();
 }).catch(e => {
   document.getElementById('app').innerHTML = '<div class="empty">data.json 没加载出来：' + esc(e.message) +
     '<br>如果是直接双击打开的 html，浏览器会拦截本地读取，需要用 http 服务打开。</div>';
