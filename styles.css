@@ -124,3 +124,13 @@ h2.sec{font-size:13px;color:var(--sub);font-weight:700;letter-spacing:.04em;marg
 .sel{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
 .sel button{font-size:12px;padding:6px 10px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--sub)}
 .sel button.on{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+
+/* ---- 星级 + 筛选芯片（必背清单版） ---- */
+.star { font-size: 11px; letter-spacing: .5px; font-weight: 700; }
+.star.s3 { color: #c0392b; }
+.star.s2 { color: #b9770e; }
+.star.s1 { color: #7f8c8d; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 12px; }
+.chip { flex: 0 0 auto; border: 1px solid #d5dbe6; background: #fff; color: #2c3e50;
+        border-radius: 999px; padding: 6px 13px; font-size: 13px; }
+.chip.on { background: #1f3864; border-color: #1f3864; color: #fff; }
