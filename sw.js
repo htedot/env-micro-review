@@ -1,5 +1,5 @@
 ﻿/* 绂荤嚎缂撳瓨锛歴hell + data.json */
-const CACHE = 'em-202611301330';
+const CACHE = 'em-202611301332';
 const ASSETS = ['./', './index.html', './styles.css', './app.js', './data.json', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
